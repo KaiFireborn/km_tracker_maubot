@@ -1,0 +1,9 @@
+maubot: 0.1.0
+id: com.kaifireborn.km_tracker
+version: 1.0.2
+license: MIT
+modules:
+  - km_tracker
+main_class: KmTracker
+database: true
+database_type: asyncpg
